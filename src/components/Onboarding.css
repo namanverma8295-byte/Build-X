@@ -1,0 +1,114 @@
+
+.onboarding-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    box-sizing: border-box;
+    background-color: #FFFFFF;
+}
+
+.onboarding-card {
+    width: 100%;
+    max-width: 420px;
+    padding: 30px;
+    border: 1px solid #EFF3F4;
+    border-radius: 16px;
+    box-sizing: border-box;
+}
+
+.onboarding-card > svg {
+    display: block;
+    margin: 0 auto 20px;
+}
+
+.onboarding-card h1 {
+    text-align: center;
+    color: #0F1419;
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.onboarding-subtitle {
+    text-align: center;
+    color: #536471;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.onboarding-user {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 14px;
+    margin-bottom: 20px;
+    background-color: #F7F9F9;
+    border-radius: 8px;
+}
+
+.onboarding-user strong {
+    color: #0F1419;
+}
+
+.onboarding-user span {
+    color: #536471;
+    font-size: 14px;
+}
+
+.onboarding-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.onboarding-card label {
+    color: #0F1419;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.onboarding-card input,
+.onboarding-card textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #CFD9DE;
+    border-radius: 7px;
+    outline: none;
+    font-family: inherit;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+.onboarding-card textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.onboarding-card input:focus,
+.onboarding-card textarea:focus {
+    border-color: #1D9BF0;
+}
+
+.onboarding-card form > button {
+    margin-top: 12px;
+    padding: 13px;
+    border: none;
+    border-radius: 25px;
+    background-color: #0F1419;
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.onboarding-card form > button:hover {
+    background-color: #272C30;
+}
+
+@media (max-width: 480px) {
+    .onboarding-card {
+        padding: 22px;
+        border: none;
+    }
+}

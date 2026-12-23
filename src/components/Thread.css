@@ -1,0 +1,177 @@
+
+.thread {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #FFFFFF;
+}
+
+
+.thread-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 16px;
+    border-bottom: 1px solid #EFF3F4;
+}
+
+.thread-header button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 50%;
+    color: #0F1419;
+}
+
+.thread-header button:hover {
+    background-color: #EFF3F4;
+}
+
+.thread-header h2 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #0F1419;
+}
+
+
+.thread-original-post {
+    display: flex;
+    gap: 12px;
+    padding: 20px 16px;
+    border-bottom: 1px solid #EFF3F4;
+}
+
+.thread-avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background-color: #D9EAF7;
+    color: #1D9BF0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.thread-post-main {
+    flex: 1;
+    min-width: 0;
+}
+
+.thread-original-post strong,
+.thread-reply strong {
+    font-size: 15px;
+    color: #0F1419;
+}
+
+.thread-original-post span,
+.thread-reply span {
+    color: #536471;
+    font-size: 14px;
+    margin-left: 6px;
+}
+
+.thread-original-post p,
+.thread-reply p {
+    margin-top: 12px;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #0F1419;
+    overflow-wrap: anywhere;
+}
+
+
+.thread-replies {
+    width: 100%;
+}
+
+.thread-reply {
+    display: flex;
+    gap: 12px;
+    padding: 16px;
+    border-bottom: 1px solid #EFF3F4;
+}
+
+.thread-reply > div:last-child {
+    flex: 1;
+    min-width: 0;
+}
+
+.no-replies {
+    padding: 24px 16px;
+    text-align: center;
+    color: #536471;
+    font-size: 14px;
+}
+
+
+.reply-composer {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px;
+    border-bottom: 1px solid #EFF3F4;
+}
+
+.reply-composer textarea {
+    width: 100%;
+    min-height: 70px;
+    border: none;
+    outline: none;
+    resize: vertical;
+    font-size: 16px;
+    font-family: inherit;
+}
+
+.reply-composer button {
+    align-self: flex-end;
+    background-color: #0F1419;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 9px 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.reply-composer button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+.thread-user-link,
+.thread-username-link {
+    border: none;
+    background: transparent;
+    padding: 0;
+    font: inherit;
+    cursor: pointer;
+}
+
+.thread-user-link {
+    color: #0F1419;
+    font-weight: 700;
+}
+
+.thread-username-link {
+    color: #536471;
+    margin-left: 6px;
+}
+
+.thread-user-link:hover,
+.thread-username-link:hover {
+    color: #1D9BF0;
+    text-decoration: underline;
+}
+
+.thread-original-post p .post-mention,
+.thread-original-post p .post-hashtag,
+.thread-reply p .post-mention,
+.thread-reply p .post-hashtag {
+    color: #1D9BF0 !important;
+    font-weight: 600;
+    margin-left: 0;
+}

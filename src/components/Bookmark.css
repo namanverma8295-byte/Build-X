@@ -1,0 +1,128 @@
+.bookmark-page {
+    width: 100%;
+    min-height: 100vh;
+    background: #FFFFFF;
+    box-sizing: border-box;
+}
+
+.bookmark-header {
+    padding: 16px;
+    border-bottom: 1px solid #EFF3F4;
+}
+
+.bookmark-header h2 {
+    font-size: 20px;
+    color: #0F1419;
+}
+
+.bookmark-header p {
+    margin-top: 4px;
+    font-size: 13px;
+    color: #536471;
+}
+
+.bookmark-feed {
+    width: 100%;
+}
+
+.bookmark-post {
+    display: flex;
+    gap: 12px;
+    padding: 16px;
+    border-bottom: 1px solid #EFF3F4;
+    cursor: pointer;
+}
+
+.bookmark-post:hover {
+    background: #F7F9F9;
+}
+
+.bookmark-avatar {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    border-radius: 50%;
+    background: #1D9BF0;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.bookmark-post-main {
+    flex: 1;
+    min-width: 0;
+}
+
+.bookmark-post-header {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    align-items: center;
+}
+
+.bookmark-post-header strong {
+    color: #0F1419;
+    font-size: 15px;
+}
+
+.bookmark-post-header span {
+    color: #536471;
+    font-size: 14px;
+}
+
+.bookmark-post-main p {
+    margin-top: 8px;
+    color: #0F1419;
+    font-size: 15px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.bookmark-post-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 12px;
+}
+
+.bookmark-post-actions span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #536471;
+    font-size: 13px;
+}
+
+.bookmark-post-actions button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    padding: 6px;
+    border-radius: 50%;
+}
+
+.bookmark-post-actions button:hover {
+    background: #E8F5FD;
+}
+
+.bookmark-empty {
+    padding: 65px 20px;
+    text-align: center;
+    color: #536471;
+}
+
+.bookmark-empty svg {
+    margin-bottom: 16px;
+}
+
+.bookmark-empty h2 {
+    color: #0F1419;
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.bookmark-empty p {
+    font-size: 14px;
+}

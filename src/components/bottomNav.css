@@ -1,0 +1,141 @@
+.bottom-nav {
+    display: flex;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    padding: 0 8px;
+    box-sizing: border-box;
+    background-color: #FFFFFF;
+    border-top: 1px solid #EFF3F4;
+    align-items: center;
+    justify-content: space-around;
+    z-index: 100;
+}
+
+.bottom-nav button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    flex: 1;
+}
+
+.bottom-nav button svg {
+    width: 25px;
+    height: 25px;
+    stroke: #0F1419;
+    stroke-width: 2;
+}
+
+.bottom-nav button.active svg {
+    stroke-width: 4.5;
+}
+
+.bottom-nav .mobile-account-button {
+    flex: 0 0 40px;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    margin-left: auto;
+    border-radius: 50%;
+    background-color: #1D9BF0;
+    color: white;
+    font-weight: 700;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@media (min-width: 769px) {
+    .bottom-nav {
+        display: none;
+    }
+}
+
+.floating-post {
+    display: none;
+    position: fixed;
+    bottom: 75px;
+    right: 20px;
+    width: 56px;
+    height: 56px;
+    border: none;
+    border-radius: 50%;
+    background-color: #1D9BF0;
+    color: #FFFFFF;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 101;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.floating-post:hover {
+    background-color: #1A8CD8;
+}
+
+@media (max-width: 768px) {
+    .floating-post {
+        display: flex;
+    }
+}
+
+.mobile-logout-menu {
+    position: fixed;
+    bottom: 75px;
+    right: 12px;
+    width: 210px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+    z-index: 200;
+    overflow: hidden;
+}
+
+.mobile-user-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 14px;
+    border-bottom: 1px solid #EFF3F4;
+}
+
+.mobile-user-info strong {
+    color: #0F1419;
+    font-size: 14px;
+}
+
+.mobile-user-info span {
+    color: #536471;
+    font-size: 12px;
+}
+
+.mobile-logout-menu > button {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+    width: 100%;
+    padding: 14px;
+    border: none;
+    background: white;
+    color: #0F1419;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: left;
+}
+
+.mobile-logout-menu > button:hover {
+    background-color: #F7F7F7;
+}
+
+.mobile-logout-menu > button:last-child {
+    color: #F4212E;
+    border-top: 1px solid #EFF3F4;
+}

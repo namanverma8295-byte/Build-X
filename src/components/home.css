@@ -1,0 +1,55 @@
+
+.home {
+    width: 100%;
+    min-height: 100vh;
+}
+
+.home-header {
+    padding: 16px;
+    border-bottom: 1px solid #EFF3F4;
+}
+
+.home-header h2 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #0F1419;
+}
+
+.feed-tabs {
+    display: flex;
+    width: 100%;
+    border-bottom: 1px solid #EFF3F4;
+}
+
+.feed-tabs button {
+    flex: 1;
+    padding: 16px;
+    border: none;
+    background: transparent;
+    color: #536471;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.feed-tabs button.active {
+    color: #0F1419;
+    font-weight: 700;
+    border-bottom: 3px solid #1D9BF0;
+}
+
+.empty-feed {
+    text-align: center;
+    padding: 40px 20px;
+    color: #657786;
+    font-size: 15px;
+}
+
+.home,
+.home * {
+    box-sizing: border-box;
+}
+
+.feed-tabs button:hover {
+    background-color: #F7F9F9;
+}

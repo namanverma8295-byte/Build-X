@@ -1,0 +1,211 @@
+.post {
+    display: flex;
+    gap: 12px;
+    padding: 16px;
+    border-bottom: 1px solid #EFF3F4;
+}
+
+.post-main {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Repost information */
+.repost-label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 8px;
+    color: #536471;
+    font-size: 13px;
+}
+
+.repost-label button {
+    border: none;
+    background: transparent;
+    padding: 0;
+    color: #536471;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.repost-label button:hover {
+    color: #1D9BF0;
+    text-decoration: underline;
+}
+
+/* Original post layout */
+.post-body {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    width: 100%;
+    min-width: 0;
+}
+
+.post-main-content {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Avatar */
+.post-avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background-color: #D9EAF7;
+    color: #1D9BF0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 17px;
+    flex-shrink: 0;
+    border: none;
+    padding: 0;
+}
+
+/* Post header */
+.post-header {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 8px;
+    position: relative;
+    min-width: 0;
+    flex-wrap: wrap;
+}
+
+.post-header strong {
+    font-size: 15px;
+    color: #0F1419;
+}
+
+.post-header span {
+    font-size: 14px;
+    color: #536471;
+}
+
+.post-content {
+    min-width: 0;
+}
+
+.post-content p {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #0F1419;
+    overflow-wrap: anywhere;
+    margin: 0;
+    white-space: pre-wrap;
+}
+
+/* Post actions */
+.post-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 14px;
+    max-width: 450px;
+    width: 100%;
+    gap: 4px;
+}
+
+.post-actions button,
+.post-options {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background: transparent;
+    color: #536471;
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 50%;
+}
+
+.post-actions button {
+    min-width: 32px;
+}
+
+.post-actions button:hover,
+.post-options:hover {
+    background-color: #E8F5FD;
+    color: #1D9BF0;
+}
+
+.post-options {
+    margin-left: auto;
+}
+
+/* Three-dot dropdown menu */
+.post-menu {
+    position: absolute;
+    top: 35px;
+    right: 0;
+    width: 150px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+    z-index: 10;
+    overflow: hidden;
+}
+
+.post-menu button {
+    width: 100%;
+    padding: 12px 16px;
+    border: none;
+    background: white;
+    color: #F4212E;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+}
+
+.post-menu button:hover {
+    background-color: #F7F7F7;
+}
+
+/* Hashtags and mentions */
+.mention,
+.hashtag {
+    color: #1D9BF0;
+    cursor: pointer;
+}
+
+/* Profile links */
+.post-user-link,
+.post-name-link,
+.post-username-link {
+    border: none;
+    background: transparent;
+    padding: 0;
+    font: inherit;
+    cursor: pointer;
+}
+
+.post-avatar.post-user-link {
+    background-color: #D9EAF7;
+    color: #1D9BF0;
+    border-radius: 50%;
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+}
+
+.post-name-link {
+    color: #0F1419;
+    font-weight: 700;
+}
+
+.post-username-link {
+    color: #536471;
+}
+
+.post-user-link:hover,
+.post-name-link:hover,
+.post-username-link:hover {
+    color: #1D9BF0;
+    text-decoration: underline;
+}
