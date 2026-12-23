@@ -4,18 +4,19 @@ A responsive social media application built for the Coding Club IIT Guwahati Bui
 
 ## Tech Stack
 
-### Frontend
+**Frontend**
 - React
 - Vite
 - CSS
 - Lucide React
 
-### Backend
+**Backend**
 - Node.js
 - Express.js
 - MongoDB Atlas
 - Mongoose
 - bcryptjs
+- JSON Web Tokens
 
 ## Features
 
@@ -39,15 +40,15 @@ A responsive social media application built for the Coding Club IIT Guwahati Bui
 - `backend/models/` — Mongoose models
 - `backend/controllers/` — Backend controllers
 - `backend/routes/` — API routes
-- `backend/seed/` — Demo seed data
+- `backend/seed/` — Database seed script
 
 ## Setup Instructions
 
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd task-A
+git clone https://github.com/namanverma8295-byte/Build-X.git
+cd Build-X
 ```
 
 ### 2. Install frontend dependencies
@@ -56,9 +57,9 @@ cd task-A
 npm install
 ```
 
-### 3. Configure the frontend
+### 3. Configure frontend environment
 
-Create a `.env.local` file in the project root:
+Create `.env.local` in the project root:
 
 ```env
 VITE_API_URL=http://localhost:5000
@@ -71,9 +72,9 @@ cd backend
 npm install
 ```
 
-### 5. Configure the backend
+### 5. Configure backend environment
 
-Create a `.env` file inside `backend/`:
+Create `.env` inside `backend/`:
 
 ```env
 PORT=5000
@@ -82,15 +83,29 @@ MONGODB_URI=your_mongodb_connection_string
 
 Replace the placeholder with your own MongoDB Atlas connection string.
 
-### 6. Start the backend
+### 6. Seed the database
 
 From the `backend/` directory:
+
+```bash
+npm run seed
+```
+
+This populates the database with demo users and posts. Running it again resets the seeded collections.
+
+### 7. Start the backend
 
 ```bash
 npm start
 ```
 
-### 7. Start the frontend
+For development with automatic restarts:
+
+```bash
+npm run dev
+```
+
+### 8. Start the frontend
 
 Open another terminal in the project root:
 
@@ -100,17 +115,7 @@ npm run dev
 
 Open the local URL displayed by Vite.
 
-## Demo Data
-
-The backend includes a seed script at `backend/seed/seedData.js`.
-
-Run it only after configuring your MongoDB connection:
-
-```bash
-node seed/seedData.js
-```
-
-Demo account:
+## Demo Account
 
 - Username: `naman`
 - Password: `BuildXDemo123`
@@ -119,4 +124,4 @@ Demo account:
 
 Never commit actual `.env` or `.env.local` files or database credentials.
 
-Use `.env.example` as a configuration reference.
+Use `backend/.env.example` as a configuration reference.
